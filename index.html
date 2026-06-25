@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiGolpe • Alerta e Proteção</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { 
+            font-family: 'Inter', system-ui, sans-serif; 
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), 
+                        url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+        .blue-accent {
+            color: #22d3ee;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+    <!-- BARRA DE ALERTA -->
+    <div class="bg-red-700 text-white py-4 text-center font-medium">
+        ⚠️ ALERTA IMPORTANTE: Golpes financeiros estão em alta. Este é um site fictício para fins educativos.
+    </div>
+
+    <!-- NAV -->
+    <nav class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-cyan-500 rounded-2xl flex items-center justify-center text-zinc-950 text-3xl font-bold">🛡️</div>
+                <span class="text-3xl font-bold tracking-tight">AntiGolpe</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-zinc-400 font-medium">
+                <a href="#golpes" class="hover:text-cyan-400 transition">Golpes Comuns</a>
+                <a href="#proteger" class="hover:text-cyan-400 transition">Como se Proteger</a>
+                <a href="#sobre" class="hover:text-cyan-400 transition">Sobre</a>
+            </div>
+            <div class="text-xs text-zinc-500">Site fictício educativo</div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg py-28 text-center">
+        <div class="max-w-5xl mx-auto px-6">
+            <p class="text-cyan-400 font-medium mb-4">Criado por Emanuelly Cabral Cadan</p>
+            <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                ALERTA DE GOLPES<br>
+                <span class="text-cyan-400">Aprenda a se proteger</span>
+            </h1>
+            <p class="text-xl max-w-2xl mx-auto text-zinc-300">
+                Site fictício com informações claras sobre os golpes mais comuns e dicas práticas de proteção digital.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="#proteger" 
+                   class="bg-cyan-500 hover:bg-cyan-400 text-zinc-950 px-10 py-6 rounded-3xl text-xl font-semibold transition">
+                    Como se Proteger
+                </a>
+                <a href="#golpes" 
+                   class="border border-cyan-500 hover:bg-zinc-900 px-10 py-6 rounded-3xl text-xl font-semibold transition">
+                    Ver Golpes Comuns
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GOLPES MAIS COMUNS -->
+    <section id="golpes" class="py-20 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Os Golpes Mais Comuns</h2>
+                <p class="text-zinc-400 text-lg">Conheça os principais golpes que circulam atualmente</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-zinc-700 hover:border-cyan-500 transition">
+                    <div class="text-5xl mb-6">📱</div>
+                    <h3 class="text-2xl font-semibold mb-3">PIX e WhatsApp Clonado</h3>
+                    <p class="text-zinc-400">Golpistas se passam por familiares ou amigos pedindo transferência urgente.</p>
+                </div>
+
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-zinc-700 hover:border-cyan-500 transition">
+                    <div class="text-5xl mb-6">💰</div>
+                    <h3 class="text-2xl font-semibold mb-3">Investimentos Falsos</h3>
+                    <p class="text-zinc-400">Promessas de altos lucros em criptomoedas, forex ou aplicações milagrosas.</p>
+                </div>
+
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-zinc-700 hover:border-cyan-500 transition">
+                    <div class="text-5xl mb-6">❤️</div>
+                    <h3 class="text-2xl font-semibold mb-3">Golpe do Romance</h3>
+                    <p class="text-zinc-400">Relacionamentos falsos que terminam com pedidos de dinheiro.</p>
+                </div>
+
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-zinc-700 hover:border-cyan-500 transition">
+                    <div class="text-5xl mb-6">🏦</div>
+                    <h3 class="text-2xl font-semibold mb-3">Falso Suporte Bancário</h3>
+                    <p class="text-zinc-400">Ligações ou mensagens fingindo ser do banco para roubar dados.</p>
+                </div>
+
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-zinc-700 hover:border-cyan-500 transition">
+                    <div class="text-5xl mb-6">📦</div>
+                    <h3 class="text-2xl font-semibold mb-3">Reembolso ou Prêmio Falso</h3>
+                    <p class="text-zinc-400">Oferecem reembolso ou prêmios para capturar seus dados pessoais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO SE PROTEGER -->
+    <section id="proteger" class="py-20 bg-zinc-950">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Como se Proteger de Golpes</h2>
+                <p class="text-zinc-400 text-lg">Dicas práticas e claras para usar no dia a dia</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-x-16 gap-y-12">
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 text-zinc-950 rounded-2xl flex items-center justify-center text-2xl font-bold">1</div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-3">Desconfie de urgência</h4>
+                        <p class="text-zinc-400">Golpistas sempre criam pressão para você decidir rápido. Pare e confirme.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 text-zinc-950 rounded-2xl flex items-center justify-center text-2xl font-bold">2</div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-3">Confirme por outro meio</h4>
+                        <p class="text-zinc-400">Ligue para a pessoa usando o número que você já tem salvo.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 text-zinc-950 rounded-2xl flex items-center justify-center text-2xl font-bold">3</div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-3">Nunca clique em links suspeitos</h4>
+                        <p class="text-zinc-400">Acesse seu banco ou apps digitando o endereço diretamente.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 text-zinc-950 rounded-2xl flex items-center justify-center text-2xl font-bold">4</div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-3">Ative proteção extra</h4>
+                        <p class="text-zinc-400">Use autenticação em duas etapas (2FA) em todas as contas importantes.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-cyan-500 text-zinc-950 rounded-2xl flex items-center justify-center text-2xl font-bold">5</div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-3">Se cair no golpe, aja rápido</h4>
+                        <p class="text-zinc-400">Bloqueie a conta, contate seu banco e registre Boletim de Ocorrência.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-20 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">Sobre este site</h2>
+            <p class="text-lg text-zinc-400 leading-relaxed">
+                Este é um <strong>site fictício</strong> criado com objetivo educativo por <strong>Emanuelly Cabral Cadan</strong>.<br><br>
+                Nosso objetivo é alertar a população sobre os golpes mais comuns e ensinar formas simples e eficazes de se proteger.
+            </p>
+            <div class="mt-12 inline-flex items-center gap-3 bg-zinc-800 px-6 py-3 rounded-2xl">
+                <div class="w-8 h-8 bg-cyan-500 rounded-full flex items-center justify-center">🛡️</div>
+                <span class="font-medium">Proteção digital é para todos</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-cyan-400 font-medium">Criado por Emanuelly Cabral Cadan</p>
+            <p class="text-zinc-500 mt-4 text-sm">
+                Site fictício para fins educativos • 2026
+            </p>
+            <p class="text-xs text-zinc-600 mt-8">
+                Este site não vende cursos nem oferece serviços pagos. É apenas um alerta educativo.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        console.log("%cSite AntiGolpe - Versão Fictícia Educativa", "color: #22d3ee; font-size: 14px;");
+    </script>
+</body>
+</html>
